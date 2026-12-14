@@ -1,0 +1,2 @@
+# Reading Mask uses only the Python standard library (tkinter + ctypes) at runtime.
+# No third-party runtime packages are required.

@@ -1,0 +1,11 @@
+{
+  "package_name": "YourPublisher.ReadingMask",
+  "publisher": "CN=00000000-0000-0000-0000-000000000000",
+  "publisher_display_name": "Your Publisher Name",
+  "display_name": "Reading Mask",
+  "description": "Desktop reading mask overlay with follow/sticky modes, customizable mask colors, blur, and keyboard shortcuts.",
+  "version": "1.1.0.0",
+  "architecture": "x64",
+  "min_version": "10.0.17763.0",
+  "max_version_tested": "10.0.26100.0"
+}

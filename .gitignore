@@ -1,0 +1,58 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging / PyInstaller / MSIX build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+*.msix
+*.msixupload
+*.appx
+*.appxbundle
+AppxManifest.xml
+
+# Certificates, private keys & local secrets (never commit to public GitHub)
+*.pfx
+*.p12
+*.cer
+*.pem
+*.key
+.env
+.env.*
+*.local.json
+msix/msix_identity.local.json
+
+# Local runtime config, logs & temporary files
+settings.json
+*.log
+*.tmp
+
+# Personal task / scratch notes
+task.txt
+task.md
+
+# Test & linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store

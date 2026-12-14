@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reading-mask"
+version = "1.1.0"
+description = "Windows desktop reading mask overlay with follow/sticky modes, customizable colors, and configurable shortcuts."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ali Elfatih" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
+dev = ["pytest>=8.0"]
+
+[project.gui-scripts]
+reading-mask = "reading_mask.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["reading_mask*"]
