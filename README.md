@@ -2,6 +2,10 @@
 
 A lightweight Windows desktop reading mask overlay that highlights a clear reading slit across your screen while dimming and optionally blurring the surrounding area.
 
+<a href="https://apps.microsoft.com/detail/9nq6qmk0kwr5?hl=en-US&gl=US">
+  <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get Reading Mask from Microsoft Store" />
+</a>
+
 ## Features
 
 - **Follow Cursor & Sticky Position Modes**:
