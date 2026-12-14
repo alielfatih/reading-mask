@@ -1,5 +1,14 @@
 # Reading Mask
 
+[![Status](https://img.shields.io/badge/status-active-brightgreen)](https://github.com/alielfatih/reading-mask)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Published-0078D6?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9nq6qmk0kwr5?hl=en-US&gl=US)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue)](https://github.com/alielfatih/reading-mask)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Top Language](https://img.shields.io/github/languages/top/alielfatih/reading-mask)](https://github.com/alielfatih/reading-mask)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9nq6qmk0kwr5?hl=en-US&gl=US)
+[![License: MIT](https://img.shields.io/github/license/alielfatih/reading-mask)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/alielfatih/reading-mask)](https://github.com/alielfatih/reading-mask/commits/main)
+
 A lightweight Windows desktop reading mask overlay that highlights a clear reading slit across your screen while dimming and optionally blurring the surrounding area.
 
 <a href="https://apps.microsoft.com/detail/9nq6qmk0kwr5?hl=en-US&gl=US">
